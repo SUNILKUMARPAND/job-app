@@ -1,0 +1,57 @@
+.job-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.job-form {
+  padding: 25px;
+  width: 350px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+}
+
+.job-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.job-form input,
+.job-form textarea {
+  width: 330px;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid green;
+  border-radius: 5px;
+}
+
+.job-form select {
+  width: 350px;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid green;
+  border-radius: 5px;
+}
+
+.job-form button {
+  width: 100%;
+  padding: 10px;
+  background: #dd5500;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.job-form button:hover {
+  background: #0056b3;
+}
+
+.success {
+  background: blanchedalmond;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+}
